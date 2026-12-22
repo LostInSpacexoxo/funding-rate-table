@@ -1,12 +1,21 @@
 # funding-rate-table
 
+[![npm](https://img.shields.io/npm/v/funding-rate-table.svg)](https://www.npmjs.com/package/funding-rate-table)
+
 Compare perpetual futures funding across Gate, KuCoin, Coinbase, Kraken, HTX and Hyperliquid. Each row shows the same base asset across venues, its lowest and highest normalized funding rates, and the difference between them. The CLI and TypeScript library use public, keyless market data.
 
 ## Install
 
 Requires Node.js 20 or newer. The library exports ES modules and TypeScript declarations.
 
-Not on npm yet. Install from GitHub:
+Run the CLI without installing, or add the library to a project:
+
+```sh
+npx funding-rate-table --assets BTC,ETH,SOL
+npm install funding-rate-table
+```
+
+Or install from GitHub:
 
 ```sh
 git clone https://github.com/LostInSpacexoxo/funding-rate-table.git
@@ -16,7 +25,7 @@ npm run build
 node dist/cli.js --help
 ```
 
-To use it as a library in another project, build it and install the local checkout directory.
+To use a GitHub checkout as a library in another project, build it and install the local checkout directory.
 
 ## CLI
 
